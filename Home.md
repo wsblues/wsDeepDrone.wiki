@@ -13,7 +13,7 @@ $ sudo apt-get install nvidia-367`
 [참고](http://webnautes.tistory.com/1046)   
 
 ## Pycharm 설치
-* gpu 에러   
+* gpu 에러 시   
 `sudo ldconfig /usr/local/cuda/lib64`   
 
 ## Opencv 설치
