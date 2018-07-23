@@ -16,7 +16,7 @@ $ sudo apt-get install nvidia-367`
 `sudo ldconfig /usr/local/cuda/lib64`   
 
 # Opencv 설치
-`: http://webnautes.tistory.com/1030`   
+`http://webnautes.tistory.com/1030`   
 
 # YOLO 설치
 [참고](https://pjreddie.com/darknet/yolo/)
