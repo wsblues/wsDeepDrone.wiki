@@ -16,10 +16,12 @@ $ sudo apt-get install nvidia-367
 
 ### Pycharm 설치
 * gpu 에러 시   
-`sudo ldconfig /usr/local/cuda/lib64`   
+```bash
+$ sudo ldconfig /usr/local/cuda/lib64
+```   
 
 ### Opencv 설치
-`http://webnautes.tistory.com/1030`   
+[참고](http://webnautes.tistory.com/1030)   
 
 ### YOLO 설치
 [참고](https://pjreddie.com/darknet/yolo/)
