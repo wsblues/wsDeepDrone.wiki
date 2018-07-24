@@ -2,7 +2,7 @@
 **Tool : Tensorflow 1.4 + CUDA 8.0 + cudnn 6.0**
 
 ### Nvidia Driver Setting
-`sudo add-apt-repository ppa:graphics-drivers/ppa`   
+```sudo add-apt-repository ppa:graphics-drivers/ppa```   
 `sudo apt-get update`   
 `sudo apt-get install nvidia-367`
 
