@@ -2,9 +2,9 @@
 **Tool : Tensorflow 1.4 + CUDA 8.0 + cudnn 6.0**
 
 ## Nvidia Driver Setting
-`sudo add-apt-repository ppa:graphics-drivers/ppa`   
-`sudo apt-get update`   
-`sudo apt-get install nvidia-367`
+`sudo add-apt-repository ppa:graphics-drivers/ppa   
+sudo apt-get update   
+sudo apt-get install nvidia-367`
 
 ## CUDA + cudnn 설치
 [참고](https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install)   
