@@ -3,9 +3,9 @@
 
 ### Nvidia Driver Setting
 ```bash 
-$ sudo add-apt-repository ppa:graphics-drivers/ppa
-$ sudo apt-get update
-$ sudo apt-get install nvidia-367
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt-get update
+sudo apt-get install nvidia-367
 ```   
 
 ### CUDA + cudnn 설치
@@ -17,7 +17,7 @@ $ sudo apt-get install nvidia-367
 ### Pycharm 설치
 * gpu 에러 시   
 ```bash
-$ sudo ldconfig /usr/local/cuda/lib64
+sudo ldconfig /usr/local/cuda/lib64
 ```   
 
 ### Opencv 설치
