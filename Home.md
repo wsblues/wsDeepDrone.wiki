@@ -22,6 +22,7 @@ sudo ldconfig /usr/local/cuda/lib64
 
 ### OpenCV 설치
 [참고](http://webnautes.tistory.com/1030)   
+* python3 에서 import cv2 에러시, 해당파일(/opt/ros/kinetic/lib/python2.7/dist-packages/cv2.so) 삭제
 
 ### YOLO 설치
 [참고](https://pjreddie.com/darknet/yolo/)
