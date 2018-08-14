@@ -11,6 +11,7 @@ sudo apt-get install nvidia-367
 ### CUDA + cudnn 설치
 [참고[CUDA8.0+cudnn6.0]](https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install)  
 [참고[CUDA9.0+cudnn7.1]](http://yahwang.tk/posts/37) 
+[참고2[CUDA9.0+cudnn7.1]](http://goodtogreate.tistory.com/entry/TensorFlow-GPU-%EB%B2%84%EC%A0%84-%EC%9A%B0%EB%B6%84%ED%88%AC-1604%EC%97%90-%EC%84%A4%EC%B9%98-%ED%95%98%EA%B8%B0)
 
 ### VirtualEnv + Tensorflow 설치
 [참고](http://webnautes.tistory.com/1046)   
