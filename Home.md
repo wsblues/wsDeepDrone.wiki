@@ -30,6 +30,7 @@ sudo ldconfig /usr/local/cuda/lib64
 ### YOLO 설치
 [참고](https://pjreddie.com/darknet/yolo/)
 * opencv version : 3.4.0
+* custom object training 방법 [참고](https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/)
 
 ### 한글셋팅
 [참고](https://yunsangq.github.io/articles/2017-02/ubuntu-keyboard)
