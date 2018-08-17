@@ -37,7 +37,7 @@ sudo ldconfig /usr/local/cuda/lib64
 [참고](https://yunsangq.github.io/articles/2017-02/ubuntu-keyboard)
 
 ### Docker 설치
-[ref](http://behonestar.tistory.com/84)
+[ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
 * Error case even after sending command related to 'authority'    
   ```bash
      sudo snap connect docker:home   
