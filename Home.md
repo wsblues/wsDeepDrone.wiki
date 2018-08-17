@@ -38,6 +38,7 @@ sudo ldconfig /usr/local/cuda/lib64
 
 ### Docker 설치
 [ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
+[ref2](https://hiseon.me/2018/02/19/install-docker/)
 * Error case even after sending command related to 'authority'    
   ```bash
      sudo snap connect docker:home   
