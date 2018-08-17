@@ -35,3 +35,6 @@ sudo ldconfig /usr/local/cuda/lib64
 
 ### 한글셋팅
 [참고](https://yunsangq.github.io/articles/2017-02/ubuntu-keyboard)
+
+### Docker 설치
+[ref](http://behonestar.tistory.com/84)
