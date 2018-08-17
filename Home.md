@@ -15,6 +15,7 @@ sudo apt-get install nvidia-367
 
 ### VirtualEnv + Tensorflow 설치
 [참고](http://webnautes.tistory.com/1046)   
+* Virtual Environment 설명[참고](https://dojang.io/mod/page/view.php?id=1168)   
 
 ### Pycharm 설치
 * gpu 에러 시   
