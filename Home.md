@@ -38,3 +38,13 @@ sudo ldconfig /usr/local/cuda/lib64
 
 ### Docker 설치
 [ref](http://behonestar.tistory.com/84)
+* Error case even after sending command related to 'authority'    
+  ```bash
+     sudo snap connect docker:home   
+     sudo addgroup --system docker   
+     sudo adduser $USER docker   
+     newgrp docker   
+     sudo apt-get install snap   
+     sudo snap disable docker   
+     sudo snap enable docker     
+   ```
