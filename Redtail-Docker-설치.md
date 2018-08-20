@@ -17,7 +17,7 @@ ex) ./build_redtail_image.sh /home/downloads/TensorRT-3.0.2.Ubuntu-16.04.3.x86_6
 ```   
       
 
-빌딩이 완료된 후, docker 이미지 확인
+빌드가 완료 후, docker 이미지 확인
 ```bash
 $ docker images   
 REPOSITORY                     TAG                            IMAGE ID            CREATED             SIZE   
@@ -33,7 +33,7 @@ run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]
   * host_data_dir      : 컨테이너에 마운트할 host 내의 폴더 전체 경로(default: /data)   
   * container_data_dir : host_data_dir이 맵핑될 컨테이너 내 폴더 전체 경로   
 
-**Note** : 모든 장치는 컨테이너 시작전에 모두 연결되어야 함(e.g.: 카메라, 조이스틱)   
+**Note** : 모든 장치는 컨테이너 시작전에 모두 연결되어야 함(e.g. 카메라, 조이스틱 등)   
 
 ### Building Components   
 catkin workspace를 생성하기 위해 다음과 같이 실행   
@@ -41,6 +41,8 @@ catkin workspace를 생성하기 위해 다음과 같이 실행
 ~/build_redtail.sh <path to source file>
 ex) ~/build_redtail.sh /home/Works/Redtail
 ```
+
+***
 
 ### Running Components   
 각 component들을 실행하기 위해, 별도의 터미널을 이용하여 실행(동일한 컨테이너 연결)   
@@ -50,5 +52,23 @@ ex) ~/build_redtail.sh /home/Works/Redtail
 cd ~/px4/Firmware/   
 make posix_sitl_default gazebo   
 ```
-  
+빌드가 완료된 후, Gazebo 활성화 됨.   
 
+#### Running MAVROS
+새로운 터미널에서, 컨테이너 실행(run run_redtail_docker.sh)
+
+컨테이너 명이 default로 되어있는 경우, 파라미터 필요없음.
+컨테이너에서 다음을 실행
+```bash
+cd ${CATKIN_WS}/
+roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557" gcs_url:="udp://@172.17.0.1"   
+```
+QGroundControl을 실행하면, 활성화 됨.
+
+#### Running Redtail Components ###
+새 터미널에서 컨테이너에 접속 후, 다음을 실행
+```bash
+cd ${CATKIN_WS}/
+rosrun joy joy_node _dev:=/dev/input/js0 _autorepeat_rate:=30 &
+rosrun px4_controller px4_controller_node _altitude_gain:=2
+```
