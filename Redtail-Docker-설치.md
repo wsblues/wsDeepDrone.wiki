@@ -103,4 +103,4 @@ Gazebo 창에서 드론 컨트롤 가능함.
     ```bash
     rosrun caffe_ros caffe_ros_node __name:=trails_dnn _prototxt_path:=/redtail/models/TrailNet_SResNet-18.prototxt _model_path:=/redtail/models/TrailNet_SResNet-18.caffemodel _output_layer:=out
     ```
-    topic list로 /trails_dnn/network/output 토픽 확인. 또는, `rostopic echo /trails_dnn/network/output'.
+    topic list로 /trails_dnn/network/output 토픽 확인. 또는, `rostopic echo /trails_dnn/network/output`.
