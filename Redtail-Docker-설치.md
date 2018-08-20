@@ -10,7 +10,9 @@ Prerequisite
 
 ### Redtail Docker
 우선, redtail/tools/simulation/docker 폴더로 이동 후, 다음과 같이 실행
-`./build_redtail_image.sh <path to TensorRT-3.0.4 tar file>`   
+"./build_redtail_image.sh <path to TensorRT-3.0.4 tar file>"
+
+   
 ex) build_redtail_image.sh /home/downloads/TensorRT-3.0.2.Ubuntu-16.04.3.x86_64.cuda-9.0.cudnn7.0.tar.gz       
 
 빌딩이 완료된 후, docker 이미지 확인
