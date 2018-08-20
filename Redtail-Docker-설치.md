@@ -108,8 +108,8 @@ Gazebo 창에서 드론 컨트롤 가능함.
     또는, `rostopic echo /trails_dnn/network/output`.   
     여기서, data 포맷을 보기 편하도록 하기 위해 다음 python 스크립트 사용   
     ```bash
-    import struct
-data = bytearray([110, 74, 230, 58, 135, 125, 95, 60, 228, 14, 124, 63, 133, 26, 6, 61, 156, 75, 115, 63, 91, 87, 138, 60])   # <- from topic list 
-print(struct.unpack('<%df' % (len(data) / 4), data))   
+    import struct   
+    data = bytearray([110, 74, 230, 58, 135, 125, 95, 60, 228, 14, 124, 63, 133, 26, 6, 61, 156, 75, 115, 63, 91, 87, 138, 60])   # <- from topic list 
+    print(struct.unpack('<%df' % (len(data) / 4), data))   
     ```
     6개의 출력확인 가능(2 heads, 3-way softmax each)
