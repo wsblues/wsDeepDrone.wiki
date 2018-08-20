@@ -96,7 +96,8 @@ Gazebo 창에서 드론 컨트롤 가능함.
    rosrun image_pub image_pub_node _img_path:=/data/videos/trail_test.mp4   
    ```
    (연속 이미지 publish @ 30fps)
-   ```rosrun image_pub image_pub_node _img_path:=/data/downloads/images/trail_right.png _pub_rate:=30 _repeat:=true   
+   ```bash
+   rosrun image_pub image_pub_node _img_path:=/data/downloads/images/trail_right.png _pub_rate:=30 _repeat:=true   
    ```
    topic list로 토픽 확인. 
    또는 `rostopic echo -n 1 /camera/image_raw`.   
