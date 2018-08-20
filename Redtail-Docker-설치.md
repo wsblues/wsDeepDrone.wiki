@@ -37,6 +37,19 @@ run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]
 **Note** : 모든 장치는 컨테이너 시작전에 모두 연결되어야 함(e.g.: 카메라, 조이스틱)   
 
 ### Building Components   
+catkin workspace를 생성하기 위해 다음과 같이 실행   
+```bash
+~/build_redtail.sh <path to source file>
+ex) ~/build_redtail.sh /home/Works/Redtail
+```
 
+### Running Components   
+각 component들을 실행하기 위해, 별도의 터미널을 이용하여 실행(동일한 컨테이너 연결)   
 
+#### Running Gazebo simulator   
+```bash
+cd ~/px4/Firmware/   
+make posix_sitl_default gazebo   
+```
+  
 
