@@ -32,7 +32,7 @@ run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]
   * container_name     : 컨테이너 명(default: redtail-sim)   
   * host_data_dir      : 컨테이너에 마운트할 host 내의 폴더 전체 경로(default: /data)   
   * container_data_dir : host_data_dir이 맵핑될 컨테이너 내 폴더 전체 경로   
-**Note ** : 모든 장치는 컨테이너 시작전에 모두 연결되어야 함(e.g.: 카메라, 조이스틱)   
+** Note ** : 모든 장치는 컨테이너 시작전에 모두 연결되어야 함(e.g.: 카메라, 조이스틱)   
 
 ### Building Components   
 
