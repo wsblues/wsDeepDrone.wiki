@@ -91,11 +91,11 @@ Gazebo 창에서 드론 컨트롤 가능함.
    source devel/setup.bash
    ```
    위는 한번만 실행   
-2. image publisher node
+2. image publisher node(from a vedio)
    ```bash 
    rosrun image_pub image_pub_node _img_path:=/data/videos/trail_test.mp4   
    ```
-   연속 이미지 publish @ 30fps
+   (연속 이미지 publish @ 30fps)
    ```rosrun image_pub image_pub_node _img_path:=/data/downloads/images/trail_right.png _pub_rate:=30 _repeat:=true   
    ```
    topic list로 토픽 확인. 
