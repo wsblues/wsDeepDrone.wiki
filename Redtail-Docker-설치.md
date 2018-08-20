@@ -25,6 +25,7 @@ nvidia-redtail-sim             kinetic-v2                     b23157eb05e7      
 ```   
 
 ### Creating Container   
+
 redtail/tools/simulation 폴더 내에 있는 run_redtail_docker.sh를 실행   
 ```Bash
 run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]
