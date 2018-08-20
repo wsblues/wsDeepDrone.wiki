@@ -8,6 +8,6 @@ Deeplearning based autonomous drone
 [ Pycharm 설치](/wsblues/wsDeepDrone/wiki/DeepLearning-환경-셋팅#pycharm-설치)     
 [ OpenCV 설치](/wsblues/wsDeepDrone/wiki/DeepLearning-환경-셋팅#opencv-설치)   
 [ Docker 설치](/wsblues/wsDeepDrone/wiki/DeepLearning-환경-셋팅#opencv-설치)   
-
+[ ubuntu 한글셋팅](/wsblues/wsDeepDrone/wiki/DeepLearning-환경-셋팅#한글셋팅)
 
 
