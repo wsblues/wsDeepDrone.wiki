@@ -1,13 +1,13 @@
 Docker for Nvidia Trailnet Simulator !!   
 
-Nvidia Trailnet 시뮬레이션을 위한 docker [참고](https://github.com/nvidia-jetson/redtail/wiki/testing-in-simulator)    
+Nvidia Trailnet 시뮬레이션을 위한 docker [[참고]](https://github.com/nvidia-jetson/redtail/wiki/testing-in-simulator)    
    
 
-Prerequisite   
-* Docker   
-* Nvidia Docker (v1)   
-  (v2 issues: OpenGL driver etc.)
-* Downloaded file : "TensorRT 3.0.4 for Ubuntu 16.04 and CUDA 9.0 tar package"
+* Prerequisite   
+  * Docker   
+  * Nvidia Docker (v1)   
+    (v2 issues: OpenGL driver etc.)
+  * Downloaded file : "TensorRT 3.0.4 for Ubuntu 16.04 and CUDA 9.0 tar package"
 
 ### Building Docker image
 우선, redtail/tools/simulation/docker 폴더로 이동 후, 다음과 같이 실행
