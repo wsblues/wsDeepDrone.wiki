@@ -43,7 +43,6 @@ catkin workspace를 생성하기 위해 다음과 같이 실행
 ex) ~/build_redtail.sh /home/Works/Redtail
 ```
 
-------
 
 ## Running Components   
 각 component들을 실행하기 위해, 별도의 터미널을 이용하여 실행(동일한 컨테이너 연결)   
