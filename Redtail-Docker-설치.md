@@ -63,7 +63,13 @@ make posix_sitl_default gazebo
 cd ${CATKIN_WS}/
 roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557" gcs_url:="udp://@172.17.0.1"   
 ```
-QGroundControl을 실행하면, 활성화 됨.
+QGroundControl을 실행하면, 활성화 됨.   
+Test   
+```bash
+commander takeoff
+commander land
+```
+
 
 ### Running Redtail Components ###
 새 터미널에서 컨테이너에 접속 후, 다음을 실행
@@ -72,3 +78,29 @@ cd ${CATKIN_WS}/
 rosrun joy joy_node _dev:=/dev/input/js0 _autorepeat_rate:=30 &
 rosrun px4_controller px4_controller_node _altitude_gain:=2
 ```
+Gazebo 창에서 드론 컨트롤 가능함.
+
+### Running DNN and controller nodes ###
+가상 영상을 활용하여 DNN으로 운영하기 위해, 다음을 실행.
+1. Create catkin workspace mappings and build nodes:   
+   ```bash
+   ln -s /redtail/ros/packages/caffe_ros ${CATKIN_WS}/src/
+   ln -s /redtail/ros/packages/image_pub ${CATKIN_WS}/src/
+   cd ${CATKIN_WS}
+   catkin_make
+   source devel/setup.bash
+   ```
+   위는 한번만 실행   
+2. image publisher node
+   ```bash 
+   rosrun image_pub image_pub_node _img_path:=/data/videos/trail_test.mp4   
+   ```
+   연속 이미지 publish @ 30fps
+   ```rosrun image_pub image_pub_node _img_path:=/data/downloads/images/trail_right.png _pub_rate:=30 _repeat:=true   
+   ```
+   topic list로 토픽 확인. 또는 `rostopic echo -n 1 /camera/image_raw`.   
+3.  DNN node 실행
+    ```bash
+    rosrun caffe_ros caffe_ros_node __name:=trails_dnn _prototxt_path:=/redtail/models/TrailNet_SResNet-18.prototxt _model_path:=/redtail/models/TrailNet_SResNet-18.caffemodel _output_layer:=out
+    ```
+    topic list로 /trails_dnn/network/output 토픽 확인. 또는, `rostopic echo /trails_dnn/network/output'.
