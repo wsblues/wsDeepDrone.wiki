@@ -41,7 +41,7 @@ ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-mas
 catkin workspace를 생성하기 위해 다음과 같이 실행   
 ```bash
 ~/build_redtail.sh <path to source file>
-ex) ~/build_redtail.sh /home/Works/Redtail
+ex) ~/build_redtail.sh /home/wsblues/Works/TrailNet/redtail-master
 ```
 
 
@@ -56,7 +56,7 @@ make posix_sitl_default gazebo
 빌드가 완료된 후, Gazebo 활성화 됨.   
 
 ### Running MAVROS
-새로운 터미널에서, 컨테이너 실행(./run_redtail_docker.sh)
+새로운 터미널에서, 컨테이너 실행(./run_redtail_docker.sh 또는 docker start redtail-sim ) 
 
 컨테이너 명이 default로 되어있는 경우, 파라미터 필요없음.
 컨테이너에서 다음을 실행
