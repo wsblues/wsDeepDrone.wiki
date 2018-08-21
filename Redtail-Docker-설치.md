@@ -28,7 +28,8 @@ nvidia-redtail-sim             kinetic-v2                     b23157eb05e7      
 
 redtail/tools/simulation 폴더 내에 있는 run_redtail_docker.sh를 실행   
 ```Bash
-./run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]
+./run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]   
+ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-master /data   
 ```
   * container_name     : 컨테이너 명(default: redtail-sim)   
   * host_data_dir      : 컨테이너에 마운트할 host 내의 폴더 전체 경로(default: /data)   
