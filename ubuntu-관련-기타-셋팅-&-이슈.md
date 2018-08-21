@@ -54,13 +54,13 @@ sudo usermod -aG docker $USER
 ```
 만약, 권한 에러가 있는 경우에는 다음을 실행 
 ```bash
-   sudo snap connect docker:home   
-   sudo addgroup --system docker   
-   sudo adduser $USER docker   
-   newgrp docker   
-   sudo apt-get install snap   
-   sudo snap disable docker   
-   sudo snap enable docker     
+sudo snap connect docker:home   
+sudo addgroup --system docker   
+sudo adduser $USER docker   
+newgrp docker   
+sudo apt-get install snap   
+sudo snap disable docker   
+sudo snap enable docker     
 ```
 
 
