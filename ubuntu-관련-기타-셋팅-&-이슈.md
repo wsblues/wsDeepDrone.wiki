@@ -1,7 +1,8 @@
 Guide for ubuntu biginners!!
 
-## ubuntu 셋팅 관련
+## ubuntu 기타 셋팅 관련
 ### 한글셋팅
+[참고](https://yunsangq.github.io/articles/2017-02/ubuntu-keyboard)
 
 ## ubuntu 이슈 관련
 
