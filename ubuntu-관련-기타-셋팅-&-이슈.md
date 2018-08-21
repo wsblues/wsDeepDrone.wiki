@@ -1,10 +1,10 @@
-Guide for ubuntu biginners!!
+ubuntu 관련 기본 설치 정보 및 이슈사항 정리
 
-## ubuntu 기타 셋팅 관련
-### 한글셋팅
+# ubuntu 기타 셋팅 관련
+## 한글셋팅
 [참고](https://yunsangq.github.io/articles/2017-02/ubuntu-keyboard)
 
-### Docker 설치
+## Docker 설치
 Docker CE(개발자 위한 무료버전)   
 [ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
 [ref2](https://hiseon.me/2018/02/19/install-docker/)   
@@ -73,7 +73,7 @@ Docker CE(개발자 위한 무료버전)
    ``` 
 
 
-## ubuntu 이슈 관련
+# ubuntu 이슈 관련
 
 * apt-get 이용관련 에러시 : 기존 리스트 정보 모드 삭제 후 재설치   
 ```basy
