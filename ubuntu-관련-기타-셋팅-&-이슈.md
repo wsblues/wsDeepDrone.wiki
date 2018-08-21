@@ -5,18 +5,63 @@ Guide for ubuntu biginners!!
 [참고](https://yunsangq.github.io/articles/2017-02/ubuntu-keyboard)
 
 ### Docker 설치
+Docker CE(개발자 위한 무료버전)   
 [ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
-[ref2](https://hiseon.me/2018/02/19/install-docker/)
-* Error case even after sending command related to 'authority'    
-  ```bash
-     sudo snap connect docker:home   
-     sudo addgroup --system docker   
-     sudo adduser $USER docker   
-     newgrp docker   
-     sudo apt-get install snap   
-     sudo snap disable docker   
-     sudo snap enable docker     
-   ```
+[ref2](https://hiseon.me/2018/02/19/install-docker/)   
+오래된 버전이 있는 경우 삭제
+```bash
+sudo apt-get remove docker docker-engine docker.io
+```
+#### Set up the repository   
+apt 패키지 업데이트
+```bash
+sudo apt-get update && sudo apt-get install \
+     apt-transport-https \
+     ca-certificates \
+     curl \
+     software-properties-common
+```
+도커 공식 GPG 키 추가
+```bash
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```
+아래와 같이 확인
+```bash
+sudo apt-key fingerprint 0EBFCD88   
+   
+pub   4096R/0EBFCD88 2017-02-22   
+      Key fingerprint = 9DC8 5822 9FC7 DD38 854A  E2D8 8D81 803C 0EBF CD88   
+uid                  Docker Release (CE deb) <docker@docker.com>   
+sub   4096R/F273FCD8 2017-02-22   
+```
+저장소 추가
+```bash
+sudo add-apt-repository \   
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \   
+   $(lsb_release -cs) \   
+   stable"   
+```
+
+#### Install Docker CE
+최신 docker CE 설치
+```bash
+sudo apt-get update && sudo apt-get install docker-ce
+```
+만약, 특정 버전 설치를 원하는 경우 [여기](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1) 참조   
+일반 사용자계정으로 docker 실행하기 위해 아래처럼 그룹 추가
+```bash
+sudo usermod -aG docker $USER
+```
+만약, 권한 에러가 있는 경우에는 다음을 실행 
+```bash
+   sudo snap connect docker:home   
+   sudo addgroup --system docker   
+   sudo adduser $USER docker   
+   newgrp docker   
+   sudo apt-get install snap   
+   sudo snap disable docker   
+   sudo snap enable docker     
+```
 
 
 ## ubuntu 이슈 관련
