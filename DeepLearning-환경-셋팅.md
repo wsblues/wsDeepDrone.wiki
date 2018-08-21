@@ -48,5 +48,4 @@ sudo ldconfig /usr/local/cuda/lib64
      sudo snap enable docker     
    ```
 
-### 한글셋팅
-[참고](https://yunsangq.github.io/articles/2017-02/ubuntu-keyboard)
+
