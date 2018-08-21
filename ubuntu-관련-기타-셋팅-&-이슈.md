@@ -62,6 +62,14 @@ sudo apt-get install snap
 sudo snap disable docker   
 sudo snap enable docker     
 ```
+docker ce를 제거할 경우에는 다음과 같이 실행
+```bash
+sudo apt-get purge docker-ce
+```
+이미지, 컨테이너 등은 자동으로 지워지지 않기 때문에, 다음과 같이 강제 삭제
+```bash
+sudo rm -rf /var/lib/docker
+``` 
 
 
 ## ubuntu 이슈 관련
