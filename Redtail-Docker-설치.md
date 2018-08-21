@@ -28,7 +28,7 @@ nvidia-redtail-sim             kinetic-v2                     b23157eb05e7      
 
 redtail/tools/simulation 폴더 내에 있는 run_redtail_docker.sh를 실행   
 ```Bash
-run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]
+./run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]
 ```
   * container_name     : 컨테이너 명(default: redtail-sim)   
   * host_data_dir      : 컨테이너에 마운트할 host 내의 폴더 전체 경로(default: /data)   
@@ -45,7 +45,7 @@ ex) ~/build_redtail.sh /home/Works/Redtail
 
 
 ## Running Components   
-각 component들을 실행하기 위해, 별도의 터미널을 이용하여 실행(동일한 컨테이너 연결)   
+각 component들을 실행하기 위해, 각자 별도의 터미널을 이용하여 실행(동일한 컨테이너 연결)   
 
 ### Running Gazebo simulator   
 ```bash
@@ -55,7 +55,7 @@ make posix_sitl_default gazebo
 빌드가 완료된 후, Gazebo 활성화 됨.   
 
 ### Running MAVROS
-새로운 터미널에서, 컨테이너 실행(run run_redtail_docker.sh)
+새로운 터미널에서, 컨테이너 실행(./run_redtail_docker.sh)
 
 컨테이너 명이 default로 되어있는 경우, 파라미터 필요없음.
 컨테이너에서 다음을 실행
