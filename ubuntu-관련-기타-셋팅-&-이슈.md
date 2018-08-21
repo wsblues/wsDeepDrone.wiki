@@ -21,11 +21,11 @@ sudo apt-get update && sudo apt-get install \
      curl \
      software-properties-common
 ```
-도커 공식 GPG 키 추가
+1. 도커 공식 GPG 키 추가
 ```bash
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 ```
-아래와 같이 확인
+   아래와 같이 확인
 ```bash
 sudo apt-key fingerprint 0EBFCD88   
    
@@ -34,7 +34,7 @@ pub   4096R/0EBFCD88 2017-02-22
 uid                  Docker Release (CE deb) <docker@docker.com>   
 sub   4096R/F273FCD8 2017-02-22   
 ```
-저장소 추가
+2. 저장소 추가
 ```bash
 sudo add-apt-repository \   
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \   
@@ -43,16 +43,17 @@ sudo add-apt-repository \
 ```
 
 #### Install Docker CE
-최신 docker CE 설치
+1. 최신 docker CE 설치
 ```bash
 sudo apt-get update && sudo apt-get install docker-ce
 ```
 만약, 특정 버전 설치를 원하는 경우 [여기](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1) 참조   
-일반 사용자계정으로 docker 실행하기 위해 아래처럼 그룹 추가
+   
+2. 일반 사용자계정으로 docker 실행하기 위해 아래처럼 그룹 추가
 ```bash
 sudo usermod -aG docker $USER
 ```
-만약, 권한 에러가 있는 경우에는 다음을 실행 
+   만약, 권한 에러가 있는 경우에는 다음을 실행 
 ```bash
 sudo snap connect docker:home   
 sudo addgroup --system docker   
@@ -62,11 +63,11 @@ sudo apt-get install snap
 sudo snap disable docker   
 sudo snap enable docker     
 ```
-docker ce를 제거할 경우에는 다음과 같이 실행
+3. docker ce를 제거할 경우에는 다음과 같이 실행
 ```bash
 sudo apt-get purge docker-ce
 ```
-이미지, 컨테이너 등은 자동으로 지워지지 않기 때문에, 다음과 같이 강제 삭제
+   이미지, 컨테이너 등은 자동으로 지워지지 않기 때문에, 다음과 같이 강제 삭제
 ```bash
 sudo rm -rf /var/lib/docker
 ``` 
