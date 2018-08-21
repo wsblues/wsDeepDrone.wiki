@@ -3,7 +3,7 @@
 Nvidia Trailnet 시뮬레이션을 위한 docker [[Nvidia github 참고]](https://github.com/nvidia-jetson/redtail/wiki/testing-in-simulator)    
    
 
-* Prerequisite   
+* Prerequisites   
   * Docker   
   * Nvidia Docker (v1)   
     (v2 issues: OpenGL driver etc.)
