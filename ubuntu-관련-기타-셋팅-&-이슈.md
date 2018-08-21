@@ -9,38 +9,38 @@ Docker CE(개발자 위한 무료버전)
 [ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
 [ref2](https://hiseon.me/2018/02/19/install-docker/)   
 오래된 버전이 있는 경우 삭제
-```bash
-sudo apt-get remove docker docker-engine docker.io
-```
+   ```bash
+   sudo apt-get remove docker docker-engine docker.io
+   ```
 #### Set up the repository   
-apt 패키지 업데이트
-```bash
-sudo apt-get update && sudo apt-get install \
-     apt-transport-https \
-     ca-certificates \
-     curl \
-     software-properties-common
-```
-1. 도커 공식 GPG 키 추가
-```bash
-curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-```
+1. apt 패키지 업데이트
+   ```bash
+   sudo apt-get update && sudo apt-get install \
+        apt-transport-https \
+        ca-certificates \
+        curl \
+        software-properties-common
+   ```
+2. 도커 공식 GPG 키 추가
+   ```bash
+   curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+   ```
    아래와 같이 확인
-```bash
-sudo apt-key fingerprint 0EBFCD88   
+   ```bash
+   sudo apt-key fingerprint 0EBFCD88   
    
-pub   4096R/0EBFCD88 2017-02-22   
-      Key fingerprint = 9DC8 5822 9FC7 DD38 854A  E2D8 8D81 803C 0EBF CD88   
-uid                  Docker Release (CE deb) <docker@docker.com>   
-sub   4096R/F273FCD8 2017-02-22   
-```
-2. 저장소 추가
-```bash
-sudo add-apt-repository \   
+   pub   4096R/0EBFCD88 2017-02-22   
+         Key fingerprint = 9DC8 5822 9FC7 DD38 854A  E2D8 8D81 803C 0EBF CD88   
+   uid                  Docker Release (CE deb) <docker@docker.com>   
+   sub   4096R/F273FCD8 2017-02-22   
+   ```
+3. 저장소 추가
+   ```bash
+   sudo add-apt-repository \   
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \   
    $(lsb_release -cs) \   
    stable"   
-```
+   ```
 
 #### Install Docker CE
 1. 최신 docker CE 설치
