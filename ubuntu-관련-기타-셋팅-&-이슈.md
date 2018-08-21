@@ -8,12 +8,12 @@ Guide for ubuntu biginners!!
 Docker CE(개발자 위한 무료버전)   
 [ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
 [ref2](https://hiseon.me/2018/02/19/install-docker/)   
-오래된 버전이 있는 경우 삭제
+   * 오래된 버전이 있는 경우 삭제   
    ```bash
    sudo apt-get remove docker docker-engine docker.io
    ```
 #### Set up the repository   
-1. apt 패키지 업데이트
+1. apt 패키지 업데이트   
    ```bash
    sudo apt-get update && sudo apt-get install \
         apt-transport-https \
@@ -21,11 +21,11 @@ Docker CE(개발자 위한 무료버전)
         curl \
         software-properties-common
    ```
-2. 도커 공식 GPG 키 추가
+2. 도커 공식 GPG 키 추가   
    ```bash
    curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
    ```
-   아래와 같이 확인
+   아래와 같이 확인   
    ```bash
    sudo apt-key fingerprint 0EBFCD88   
    
@@ -34,7 +34,7 @@ Docker CE(개발자 위한 무료버전)
    uid                  Docker Release (CE deb) <docker@docker.com>   
    sub   4096R/F273FCD8 2017-02-22   
    ```
-3. 저장소 추가
+3. 저장소 추가   
    ```bash
    sudo add-apt-repository \   
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \   
@@ -44,33 +44,33 @@ Docker CE(개발자 위한 무료버전)
 
 #### Install Docker CE
 1. 최신 docker CE 설치
-```bash
-sudo apt-get update && sudo apt-get install docker-ce
-```
-만약, 특정 버전 설치를 원하는 경우 [여기](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1) 참조   
+   ```bash
+   sudo apt-get update && sudo apt-get install docker-ce
+   ```
+   만약, 특정 버전 설치를 원하는 경우 [여기](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1) 참조   
    
 2. 일반 사용자계정으로 docker 실행하기 위해 아래처럼 그룹 추가
-```bash
-sudo usermod -aG docker $USER
-```
+   ```bash
+   sudo usermod -aG docker $USER
+   ```
    만약, 권한 에러가 있는 경우에는 다음을 실행 
-```bash
-sudo snap connect docker:home   
-sudo addgroup --system docker   
-sudo adduser $USER docker   
-newgrp docker   
-sudo apt-get install snap   
-sudo snap disable docker   
-sudo snap enable docker     
-```
+   ```bash
+   sudo snap connect docker:home   
+   sudo addgroup --system docker   
+   sudo adduser $USER docker   
+   newgrp docker   
+   sudo apt-get install snap   
+   sudo snap disable docker   
+   sudo snap enable docker     
+   ```
 3. docker ce를 제거할 경우에는 다음과 같이 실행
-```bash
-sudo apt-get purge docker-ce
-```
+   ```bash
+   sudo apt-get purge docker-ce
+   ```
    이미지, 컨테이너 등은 자동으로 지워지지 않기 때문에, 다음과 같이 강제 삭제
-```bash
-sudo rm -rf /var/lib/docker
-``` 
+   ```bash
+   sudo rm -rf /var/lib/docker
+   ``` 
 
 
 ## ubuntu 이슈 관련
