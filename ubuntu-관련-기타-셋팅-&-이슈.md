@@ -9,9 +9,9 @@ Docker CE(개발자 위한 무료버전)
 [ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
 [ref2](https://hiseon.me/2018/02/19/install-docker/)   
    * 오래된 버전이 있는 경우 삭제   
-   ```bash
-   sudo apt-get remove docker docker-engine docker.io
-   ```
+    ```bash
+    sudo apt-get remove docker docker-engine docker.io
+    ```
 #### Set up the repository   
 1. apt 패키지 업데이트   
    ```bash
