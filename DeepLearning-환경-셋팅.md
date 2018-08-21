@@ -34,18 +34,5 @@ sudo ldconfig /usr/local/cuda/lib64
 * custom object training 방법 [참고](https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/)
 
 
-### Docker 설치
-[ref](https://docs.docker.com/install/linux/docker-ce/ubuntu/#install-docker-ce-1)
-[ref2](https://hiseon.me/2018/02/19/install-docker/)
-* Error case even after sending command related to 'authority'    
-  ```bash
-     sudo snap connect docker:home   
-     sudo addgroup --system docker   
-     sudo adduser $USER docker   
-     newgrp docker   
-     sudo apt-get install snap   
-     sudo snap disable docker   
-     sudo snap enable docker     
-   ```
 
 
