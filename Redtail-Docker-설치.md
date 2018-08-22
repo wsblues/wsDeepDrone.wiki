@@ -78,14 +78,16 @@ commander land
 
 
 ### Running Redtail Components ###
-새 터미널에서 컨테이너에 접속 후, 다음을 실행
+새 터미널에서 컨테이너에 접속 후, 조이스틱 연결이 되어 있는 지 확인   
+`ls /dev/input/js*`   
+확인된 후 다음을 실행   
 ```bash
 cd ${CATKIN_WS}/
 rosrun joy joy_node _dev:=/dev/input/js0 _autorepeat_rate:=30 &
 rosrun px4_controller px4_controller_node _altitude_gain:=2
 ```
-Gazebo 창에서 드론 컨트롤 가능함.
-**Note** : `ls /dev/input/js*`
+Gazebo 창에서 드론 컨트롤 가능함. 
+`rostopic echo /joy` : 토픽 확인 가능   
 
 ### Running DNN and controller nodes ###
 가상 영상을 활용하여 DNN으로 운영하기 위해, 다음을 실행.
