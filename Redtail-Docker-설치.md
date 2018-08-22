@@ -130,8 +130,8 @@ libGL error: failed to load driver: swrast
 ./NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
 ```
 **Note** : 그렇지 않으면, 인스톨러가 host 모듈을 보고 진행 중단 가능   
-`nvidia-smi`로 버전 확인
-2. 또는 
+`nvidia-smi`로 버전 확인   
+2. 또는 다음과 같은 display 에러 발생 가능
 ```bash 
 No protocol specified
 Error: couldn't open display unix:0
