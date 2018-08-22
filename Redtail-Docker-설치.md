@@ -101,7 +101,7 @@ Gazebo 창에서 드론 컨트롤 가능함.
    source devel/setup.bash
    ```
    위는 한번만 실행   
-2. image publisher node(from a vedio)
+2. image publisher node(from a video)
    ```bash 
    rosrun image_pub image_pub_node _img_path:=/data/videos/trail_test.mp4   
    ```
@@ -110,11 +110,15 @@ Gazebo 창에서 드론 컨트롤 가능함.
    rosrun image_pub image_pub_node _img_path:=/data/downloads/images/trail_right.png _pub_rate:=30 _repeat:=true   
    ```
    topic list로 토픽 확인.   
-   또는 `rostopic echo -n 1 /camera/image_raw`.   
+   또는 `rostopic echo -n 1 /camera/image_raw`.     
+
+   **Note** : host에서 불러오지 못하는 경우, 컨테이너로 복사 후 실행    
 3.  DNN node 실행
     ```bash
     rosrun caffe_ros caffe_ros_node __name:=trails_dnn _prototxt_path:=/redtail/models/TrailNet_SResNet-18.prototxt _model_path:=/redtail/models/TrailNet_SResNet-18.caffemodel _output_layer:=out
     ```
+    **Note** : host에서 불러오지 못하는 경우, 컨테이너로 해당 파일들을 복사 후 실행   
+
     topic list로 /trails_dnn/network/output 토픽 확인.   
     또는, `rostopic echo /trails_dnn/network/output`.   
     여기서, data 포맷을 보기 편하도록 하기 위해 다음 python 스크립트 사용   
