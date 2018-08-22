@@ -122,23 +122,24 @@ Gazebo 창에서 드론 컨트롤 가능함.
 
 ## Gazebo 실행 시 그래픽 이슈
 1. 다음과 같은 에러는 Graphic driver 이슈임.
-```bash
-libGL error: failed to load driver: swrast
-```
-이 경우, host와 동일한 드라이버를 다음과 같이 내부에 설치.    
-```bash
-./NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
-```
-**Note** : 그렇지 않으면, 인스톨러가 host 모듈을 보고 진행 중단 가능   
-**Note** : 필요 시, 파일을 실행 가능하도록 권한 설정 `chmod +x ./your-nvidia-file.run`
-`nvidia-smi`로 버전 확인   
+   ```bash
+   libGL error: failed to load driver: swrast
+   ```
+   이 경우, host와 동일한 드라이버를 다음과 같이 내부에 설치.    
+   ```bash
+   ./NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
+   ```
+   **Note** : 그렇지 않으면, 인스톨러가 host 모듈을 보고 진행 중단 가능   
+   **Note** : 필요 시, 파일을 실행 가능하도록 권한 설정   
+   `chmod +x ./your-nvidia-file.run`
+   `nvidia-smi`로 버전 확인   
 
 2. 또는 다음과 같은 display 에러 발생 가능
-```bash 
-No protocol specified
-Error: couldn't open display unix:0
-```
-이 경우, host 에서 docker file을 실행시키기 전 다음을 실행   
-```bash
-xhost +local:root
-```
+   ```bash 
+   No protocol specified
+   Error: couldn't open display unix:0
+   ```
+   이 경우, host 에서 docker file을 실행시키기 전 다음을 실행   
+   ```bash
+   xhost +local:root
+   ```
