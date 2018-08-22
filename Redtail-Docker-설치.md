@@ -68,7 +68,7 @@ docker exec -it container_name bash
 cd ${CATKIN_WS}/
 roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557" gcs_url:="udp://@172.17.0.1"   
 ```
-QGroundControl을 실행하면, 연결이 완료되는 것을 확인 가능.   
+QGroundControl을 실행하면, 연결이 완료되는 것을 확인 가능.     
 아래와 같은 간단한 테스트기동으로 연결 확인.   
 Test 하기 위해 현재 컨테이너에서 엔터친 후 다음 실행(`pxh> 프롬프트 활성화`)   
 ```bash
