@@ -34,5 +34,10 @@ sudo ldconfig /usr/local/cuda/lib64
 * custom object training 방법 [참고](https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/)
 
 
+### caffe 설치
+
+[설치 에러 시 참고](https://github.com/Hahnnz/Caffe_Tutorial/wiki/0.-Caffe-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)
+
+
 
 
