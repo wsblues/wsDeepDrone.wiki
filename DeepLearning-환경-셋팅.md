@@ -35,8 +35,9 @@ sudo ldconfig /usr/local/cuda/lib64
 
 
 ## caffe 설치
-[[참고]](https://chunml.github.io/ChunML.github.io/project/Installing-Caffe-Ubuntu/)
-[설치 에러 시 참고](https://github.com/Hahnnz/Caffe_Tutorial/wiki/0.-Caffe-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)
+[[참고]](https://chunml.github.io/ChunML.github.io/project/Installing-Caffe-Ubuntu/)   
+[설치 에러 시 참고1](https://github.com/Hahnnz/Caffe_Tutorial/wiki/0.-Caffe-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)   
+[설치 에러시 참고2](http://iamyoonkim.tistory.com/6)
 ### * hdf5 에러
 ```bash
 cd /usr/lib/x86_64-linux-gnu   
