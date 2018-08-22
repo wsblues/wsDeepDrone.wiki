@@ -114,4 +114,16 @@ Gazebo 창에서 드론 컨트롤 가능함.
     data = bytearray([110, 74, 230, 58, 135, 125, 95, 60, 228, 14, 124, 63, 133, 26, 6, 61, 156, 75, 115, 63, 91, 87, 138, 60])   # <- from topic list 
     print(struct.unpack('<%df' % (len(data) / 4), data))   
     ```
-    6개의 출력확인 가능(2 heads, 3-way softmax each)
+    6개의 출력확인 가능(2 heads, 3-way softmax each)   
+
+## Graphic driver 이슈
+Gazebo가 실행되지 않고 다음과 같은 이슈가 발생가능
+```bash
+libGL error: failed to load driver: swrast
+```
+이 경우, host와 동일한 드라이버를 다음과 같이 내부에 설치.    
+```bash
+./NVIDIA-DRIVER.run -a -N --ui=none --no-kernel-module
+```
+**Note** : 그렇지 않으면, 인스톨러가 host 모듈을 보고 진행 중단 가능   
+`nvidia-smi`로 버전 확인
