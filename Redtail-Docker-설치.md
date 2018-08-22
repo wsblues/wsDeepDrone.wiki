@@ -144,7 +144,7 @@ Gazebo 창에서 드론 컨트롤 가능함.
    No protocol specified
    Error: couldn't open display unix:0
    ```
-   이 경우, host 에서 docker file을 실행시키기 전 다음을 실행   
+   이 경우, host 에서 docker file을 실행시키기 전 다음을 실행(또는, bashrc에 추가)   
    ```bash
    xhost +local:root
    ```
