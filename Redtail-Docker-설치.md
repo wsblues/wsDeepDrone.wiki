@@ -56,7 +56,10 @@ make posix_sitl_default gazebo
 빌드가 완료된 후, Gazebo 활성화 됨.   
 
 ### Running MAVROS
-새로운 터미널에서, 컨테이너 실행(./run_redtail_docker.sh 또는 docker start redtail-sim ) 
+새로운 터미널에서, 컨테이너 실행
+```bash
+docker exec -it container_name bash
+```
 
 컨테이너 명이 default로 되어있는 경우, 파라미터 필요없음.
 컨테이너에서 다음을 실행
