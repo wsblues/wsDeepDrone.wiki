@@ -17,7 +17,7 @@ ex) ./build_redtail_image.sh /home/wsblues/Downloads/TensorRT-3.0.4.Ubuntu-16.04
 ```   
       
 
-빌드가 완료 후, docker 이미지 확인
+빌드 완료 후, docker 이미지 확인
 ```bash
 $ docker images   
 REPOSITORY                     TAG                            IMAGE ID            CREATED             SIZE   
