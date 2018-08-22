@@ -54,6 +54,7 @@ cd ~/px4/Firmware/
 make posix_sitl_default gazebo   
 ```
 빌드가 완료된 후, Gazebo 활성화 됨.   
+**Note** : Gazebo 실행이 안되는 경우, [여기](/wsblues/wsDeepDrone/wiki/Redtail-Docker-설치#graphic-driver-이슈)를 참고
 
 ### Running MAVROS
 새로운 터미널에서, 컨테이너 실행
@@ -119,8 +120,8 @@ Gazebo 창에서 드론 컨트롤 가능함.
     ```
     6개의 출력확인 가능(2 heads, 3-way softmax each)   
 
-## Graphic driver 이슈
-Gazebo가 실행되지 않고 다음과 같은 이슈가 발생가능
+## Gazebo 실행 시 그래픽 이슈
+1. 다음과 같은 에러는 Graphic driver 이슈임.
 ```bash
 libGL error: failed to load driver: swrast
 ```
@@ -130,3 +131,12 @@ libGL error: failed to load driver: swrast
 ```
 **Note** : 그렇지 않으면, 인스톨러가 host 모듈을 보고 진행 중단 가능   
 `nvidia-smi`로 버전 확인
+2. 또는 
+```bash 
+No protocol specified
+Error: couldn't open display unix:0
+```
+이 경우, host 에서 docker file을 실행시키기 전 다음을 실행   
+```bash
+xhost +local:root
+```
