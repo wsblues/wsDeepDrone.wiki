@@ -37,6 +37,8 @@ sudo ldconfig /usr/local/cuda/lib64
 ### caffe 설치
 
 [설치 에러 시 참고](https://github.com/Hahnnz/Caffe_Tutorial/wiki/0.-Caffe-%EC%84%A4%EC%B9%98-%EB%B0%A9%EB%B2%95)
+* nvcc fatal : Unsupported gpu architecture 'compute_20'    
+  : remove the line -gencode arch=compute_20,code=sm_20 and -gencode arch=compute_20,code=sm_21 in Makefile.config.
 
 
 
