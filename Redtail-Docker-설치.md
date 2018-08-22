@@ -54,7 +54,7 @@ cd ~/px4/Firmware/
 make posix_sitl_default gazebo   
 ```
 빌드가 완료된 후, Gazebo 활성화 됨.   
-**Note** : Gazebo 실행이 안되는 경우, [여기](/wsblues/wsDeepDrone/wiki/Redtail-Docker-설치#graphic-driver-이슈)를 참고
+**Note** : Gazebo 실행이 안되는 경우, [여기](/wsblues/wsDeepDrone/wiki/Redtail-Docker-설치#gazebo-실행-시-그래픽-이슈)를 참고
 
 ### Running MAVROS
 새로운 터미널에서, 컨테이너 실행
