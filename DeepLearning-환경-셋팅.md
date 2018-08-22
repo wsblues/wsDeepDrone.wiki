@@ -51,7 +51,15 @@ LIBRARY_DIRS := $(PYTHON_LIB) /usr/local/lib /usr/lib /usr/lib/x86_64-linux-gnu/
 ```
 
 ### * nvcc fatal : Unsupported gpu architecture 'compute_20'    
+```bash
 : remove the line -gencode arch=compute_20,code=sm_20 and -gencode arch=compute_20,code=sm_21 in Makefile.config.
+```
+
+### import 에러(google.protobuf, skimage)
+```bash
+pip install protobuf   
+pip install scikit-image
+```
 
 
 
