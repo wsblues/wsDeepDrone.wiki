@@ -71,6 +71,11 @@ Docker CE(개발자 위한 무료버전)
    ```bash
    sudo rm -rf /var/lib/docker
    ``` 
+#### 파일 복사 명령
+1. host -> container   
+`docker cp /path/파일 mycontainer:/path/파일`   
+2. container -> host  
+`docker cp mycontainer:/path/파일 /path/파일`   
 
 
 # ubuntu 이슈 관련
