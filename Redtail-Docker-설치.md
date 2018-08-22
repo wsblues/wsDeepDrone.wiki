@@ -79,6 +79,7 @@ commander land
 
 ### Running Redtail Components ###
 새 터미널에서 컨테이너에 접속 후, 조이스틱 연결이 되어 있는 지 확인   
+(컨테이너 시작 전부터 연결이 되어 있지 않으면 확인 안됨)   
 `ls /dev/input/js*`   
 확인된 후 다음을 실행   
 ```bash
