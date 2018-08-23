@@ -127,8 +127,8 @@ Gazebo 창에서 드론 컨트롤 가능함.
     6개의 출력확인 가능(2 heads, 3-way softmax each)   
 
 4.  DNN 활성화   
-    호버 중인 드론의 모드 전환이 필요   
-    조이스틱 A 버튼 : DNN activated
+    호버 중인 드론의 모드 전환 필요   
+    조이스틱 A 버튼 : DNN activated   
     조이스틱 B 버튼 : DNN disabled
 
 ## Gazebo 실행 시 그래픽 이슈
