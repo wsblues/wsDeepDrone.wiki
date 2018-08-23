@@ -112,7 +112,7 @@ Gazebo 창에서 드론 컨트롤 가능함.
    **Note** : host에서 불러오지 못하는 경우, 컨테이너로 복사 후 실행    
 3.  DNN node 실행
     ```bash
-    rosrun caffe_ros caffe_ros_node __name:=trails_dnn _prototxt_path:=/redtail/models/TrailNet_SResNet-18.prototxt _model_path:=/redtail/models/TrailNet_SResNet-18.caffemodel _output_layer:=out
+    rosrun caffe_ros caffe_ros_node __name:=trails_dnn _prototxt_path:=/root/models/TrailNet_SResNet-18.prototxt _model_path:=/root/models/TrailNet_SResNet-18.caffemodel _output_layer:=out
     ```
     **Note** : host에서 불러오지 못하는 경우, 컨테이너로 해당 파일들을 복사 후 실행   
 
