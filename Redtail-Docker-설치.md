@@ -57,20 +57,16 @@ make posix_sitl_default gazebo
 **Note** : Gazebo 실행이 안되는 경우, [여기](/wsblues/wsDeepDrone/wiki/Redtail-Docker-설치#gazebo-실행-시-그래픽-이슈)를 참고
 
 ### Running MAVROS
-새로운 터미널에서, 컨테이너 실행
-```bash
-docker exec -it container_name bash
-```
+새로운 터미널에서, 컨테이너 실행 `docker exec -it container_name bash`   
 
-컨테이너 명이 default로 되어있는 경우, 파라미터 필요없음.
 컨테이너에서 다음을 실행
 ```bash
 cd ${CATKIN_WS}/
 roslaunch mavros px4.launch fcu_url:="udp://:14540@127.0.0.1:14557" gcs_url:="udp://@172.17.0.1"   
 ```
-QGroundControl을 실행하면, 연결이 완료되는 것을 확인 가능.     
+host에서 QGroundControl을 실행하면, 연결이 완료되는 것을 확인 가능.     
 아래와 같은 간단한 테스트기동으로 연결 확인.   
-Test 하기 위해 현재 컨테이너에서 엔터친 후 다음 실행(`pxh> 프롬프트 활성화`)   
+Test 하기 위해 gazebo 컨테이너에서 엔터친 후 다음 실행(`pxh> 프롬프트 활성화`)   
 ```bash
 commander takeoff
 commander land
@@ -128,6 +124,8 @@ Gazebo 창에서 드론 컨트롤 가능함.
     print(struct.unpack('<%df' % (len(data) / 4), data))   
     ```
     6개의 출력확인 가능(2 heads, 3-way softmax each)   
+
+    **Note** : 조이스틱에서 A 버튼을 눌러야 DNN 명령 전달
 
 ## Gazebo 실행 시 그래픽 이슈
 1. 다음과 같은 에러는 Graphic driver 이슈임.
