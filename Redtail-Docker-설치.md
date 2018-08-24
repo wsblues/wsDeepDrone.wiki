@@ -37,7 +37,8 @@ ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-mas
   * container_name     : 컨테이너 명(default: redtail-sim)   
   * host_data_dir      : 컨테이너에 마운트할 host 내의 폴더 전체 경로  
   * container_data_dir : host_data_dir이 맵핑될 컨테이너 내 폴더 전체 경로   
-컨테이너 /root 디렉토리에서 파일들이 공유되었는지 확인   
+
+**Note** : 컨테이너 /root 디렉토리에서 파일들이 공유되었는지 확인   
 
 **Note** : 모든 장치는 컨테이너 시작 전에 모두 연결되어야 함(e.g. 카메라, 조이스틱 등)   
 
