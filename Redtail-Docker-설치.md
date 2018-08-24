@@ -115,12 +115,12 @@ Gazebo 창에서 드론 컨트롤 가능함.
    topic list로 토픽 확인.   
    또는 `rostopic echo -n 1 /camera/image_raw`.     
 
-   **Note** : host에서 불러오지 못하는 경우, 컨테이너로 복사 후 실행    
+   **Note** : symlink가 잘 안되는 경우, 컨테이너로 복사 후 실행    
 3.  DNN node 실행
     ```bash
     rosrun caffe_ros caffe_ros_node __name:=trails_dnn _prototxt_path:=/root/models/TrailNet_SResNet-18.prototxt _model_path:=/root/models/TrailNet_SResNet-18.caffemodel _output_layer:=out
     ```
-    **Note** : host에서 불러오지 못하는 경우, 컨테이너로 해당 파일들을 복사 후 실행   
+    **Note** : symlink가 잘 안되는 경우, 컨테이너로 해당 파일들을 복사 후 실행   
 
     topic list로 /trails_dnn/network/output 토픽 확인.   
     또는, `rostopic echo /trails_dnn/network/output`.   
