@@ -94,7 +94,7 @@ Gazebo 창에서 드론 컨트롤 가능함.
 `rostopic echo /joy` : 토픽 확인 가능   
 
 ### Running DNN and controller nodes ###
-가상 영상을 활용하여 DNN으로 운영하기 위해, 다음을 실행. (
+가상 영상을 활용하여 DNN으로 운영하기 위해, 다음을 실행. (위 Building Components단계가 잘 된 경우, skip 가능)   
 1. Create catkin workspace mappings and build nodes:   
    ```bash
    ln -s /ros/packages/caffe_ros ${CATKIN_WS}/src/ # (공유된 컨테이너 디렉토리 안에서의 symlink : host-container 간 아님)
