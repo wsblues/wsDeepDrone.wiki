@@ -45,7 +45,7 @@ ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-mas
 ## Building Components   
 symlink 생성 및 component 빌드하기 위해 다음과 같이 실행   
 ```bash
-~/build_redtail.sh <path to source file in the container>
+~/build_redtail.sh <path to redtail folder in the container>
 ex) ~/build_redtail.sh /root
 ```
 (위는 다음과 같이 Symlink를 위한 용도 
