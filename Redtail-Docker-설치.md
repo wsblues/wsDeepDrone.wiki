@@ -9,8 +9,10 @@ Nvidia Trailnet 시뮬레이션을 위한 docker [[Nvidia github 참고]](https:
     (v2 issues: OpenGL driver etc.)
   * Downloaded file : "TensorRT 3.0.4 for Ubuntu 16.04 and CUDA 9.0 tar package"
 
-## Building Docker image
-우선, redtail/tools/simulation/docker 폴더로 이동 후, 다음과 같이 실행
+## Building Docker image   
+
+우선, [redtail github](https://github.com/NVIDIA-Jetson/redtail)에서 코드 다운로드      
+redtail/tools/simulation/docker 폴더로 이동 후, 다음과 같이 실행
 ```bash
 ./build_redtail_image.sh <path to TensorRT-3.0.4 tar file>   
 ex) ./build_redtail_image.sh /home/wsblues/Downloads/TensorRT-3.0.4.Ubuntu-16.04.3.x86_64.cuda-9.0.cudnn7.0.tar.gz       
