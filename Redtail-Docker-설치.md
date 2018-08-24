@@ -48,7 +48,8 @@ symlink 생성 및 component 빌드하기 위해 다음과 같이 실행
 ~/build_redtail.sh <path to source file in the container>
 ex) ~/build_redtail.sh /root
 ```
-
+위는 다음과 같이 Symlink를 위해 사용됨.
+`ln -s ${path}/ros/packages/caffe_ros ${CATKIN_WS}/src/`   
 
 ## Running Components   
 각 component들을 실행하기 위해, 각자 별도의 터미널을 이용하여 실행(동일한 컨테이너 연결)   
