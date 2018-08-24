@@ -45,8 +45,8 @@ ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-mas
 ## Building Components   
 symlink 생성 및 component 빌드하기 위해 다음과 같이 실행   
 ```bash
-~/build_redtail.sh <path to source file>
-ex) ~/build_redtail.sh /home/wsblues/Works/TrailNet/redtail-master
+~/build_redtail.sh <path to source file in the container>
+ex) ~/build_redtail.sh /root
 ```
 
 
@@ -93,7 +93,7 @@ Gazebo 창에서 드론 컨트롤 가능함.
 `rostopic echo /joy` : 토픽 확인 가능   
 
 ### Running DNN and controller nodes ###
-가상 영상을 활용하여 DNN으로 운영하기 위해, 다음을 실행.
+가상 영상을 활용하여 DNN으로 운영하기 위해, 다음을 실행. (
 1. Create catkin workspace mappings and build nodes:   
    ```bash
    ln -s /ros/packages/caffe_ros ${CATKIN_WS}/src/ # (공유된 컨테이너 디렉토리 안에서의 symlink : host-container 간 아님)
