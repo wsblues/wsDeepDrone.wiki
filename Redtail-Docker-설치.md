@@ -27,15 +27,17 @@ nvidia-redtail-sim             kinetic-v2                     b23157eb05e7      
 ## Creating Container   
 
 redtail/tools/simulation 폴더 내에 있는 run_redtail_docker.sh를 실행   
+(데이터 볼륨을 통해 host_data_dir을 container_data_dir에 공유)
 ```Bash
 ./run_redtail_docker.sh [container_name] [host_data_dir] [container_data_dir]   
-ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-master /data   
+ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-master /root   
 ```
   * container_name     : 컨테이너 명(default: redtail-sim)   
-  * host_data_dir      : 컨테이너에 마운트할 host 내의 폴더 전체 경로(default: /data)   
+  * host_data_dir      : 컨테이너에 마운트할 host 내의 폴더 전체 경로  
   * container_data_dir : host_data_dir이 맵핑될 컨테이너 내 폴더 전체 경로   
+컨테이너 /root 디렉토리에서 파일들이 공유되었는지 확인   
 
-**Note** : 모든 장치는 컨테이너 시작전에 모두 연결되어야 함(e.g. 카메라, 조이스틱 등)   
+**Note** : 모든 장치는 컨테이너 시작 전에 모두 연결되어야 함(e.g. 카메라, 조이스틱 등)   
 
 ## Building Components   
 symlink 생성 및 component 빌드하기 위해 다음과 같이 실행   
@@ -91,8 +93,8 @@ Gazebo 창에서 드론 컨트롤 가능함.
 가상 영상을 활용하여 DNN으로 운영하기 위해, 다음을 실행.
 1. Create catkin workspace mappings and build nodes:   
    ```bash
-   ln -s /redtail/ros/packages/caffe_ros ${CATKIN_WS}/src/
-   ln -s /redtail/ros/packages/image_pub ${CATKIN_WS}/src/
+   ln -s /ros/packages/caffe_ros ${CATKIN_WS}/src/ # (공유된 컨테이너 디렉토리 안에서의 symlink : host-container 간 아님)
+   ln -s /ros/packages/image_pub ${CATKIN_WS}/src/
    cd ${CATKIN_WS}
    catkin_make
    source devel/setup.bash
