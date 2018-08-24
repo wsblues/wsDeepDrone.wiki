@@ -38,7 +38,7 @@ ex) ./run_redtail_docker.sh redtail-sim /home/wsblues/Works/TrailNet/redtail-mas
 **Note** : 모든 장치는 컨테이너 시작전에 모두 연결되어야 함(e.g. 카메라, 조이스틱 등)   
 
 ## Building Components   
-catkin workspace를 생성하기 위해 다음과 같이 실행   
+symlink 및 catkin workspace를 생성하기 위해 다음과 같이 실행   
 ```bash
 ~/build_redtail.sh <path to source file>
 ex) ~/build_redtail.sh /home/wsblues/Works/TrailNet/redtail-master
