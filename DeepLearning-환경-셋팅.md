@@ -32,7 +32,7 @@ sudo ldconfig /usr/local/cuda/lib64
 [참고](https://pjreddie.com/darknet/yolo/)
 * opencv version : 3.4.0
 * custom object training 방법 [참고](https://timebutt.github.io/static/how-to-train-yolov2-to-detect-custom-objects/)
-
+* url 경우: ... cfg/coco.data cfg/yolo.cfg yolo.weights http://192.168.0.61:8080/video?dummy=param.mjpg -i 0
 
 ## caffe 설치
 [[참고]](https://chunml.github.io/ChunML.github.io/project/Installing-Caffe-Ubuntu/)   
