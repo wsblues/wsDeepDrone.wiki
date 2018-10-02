@@ -17,7 +17,8 @@ sudo apt-get install nvidia-367
 [참고](http://webnautes.tistory.com/1046)   
 * Virtual Environment 설명 [참고](https://dojang.io/mod/page/view.php?id=1168)   
 * VirtualEnv 사용법   
-   * 생성 : `$ virtualenv [venv명] --python=python3.5`   
+   * 설치 : `$ pip3 install virtualenv # for 3.5`
+   * 생성 : `$ virtualenv [venv명] --python=python3.5 # (or, --python=python3)`   
    * 활성화 : `$ . ~/venv명/bin/activate`   
    * 모듈 리스트 저장 : `$ pip freeze > requirements.txt`  
    * 종료 : `$ deactivate` 
