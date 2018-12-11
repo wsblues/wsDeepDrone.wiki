@@ -85,3 +85,6 @@ Docker CE(개발자 위한 무료버전)
 sudo rm -rf /var/lib/apt/lists/*
 sudo apt-get update
 ```   
+
+# ffmpeg install
+[ref](http://b1ix.net/184)
