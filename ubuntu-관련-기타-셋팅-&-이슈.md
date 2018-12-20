@@ -81,10 +81,29 @@ Docker CE(개발자 위한 무료버전)
 # ubuntu 이슈 관련
 
 * apt-get 이용관련 에러시 : 기존 리스트 정보 모드 삭제 후 재설치   
-```basy
+```bash
 sudo rm -rf /var/lib/apt/lists/*
 sudo apt-get update
 ```   
-
-# ffmpeg install
+* av install 관련 해결
+```bash
+# Get PyAV from GitHub.   
+$ git clone git@github.com:mikeboers/PyAV.git   
+$ cd PyAV   
+   
+# Prep a virtualenv.   
+$ source scripts/activate.sh   
+   
+# Install basic requirements.   
+$ pip install -r tests/requirements.txt   
+   
+# Optionally build FFmpeg.   
+$ ./scripts/build-deps   
+   
+# Build PyAV.   
+$ make   
+# or   
+$ python setup.py build_ext --inplace   
+```
+# ffmpeg를 별도로 셋팅하고 싶은 경우
 [ref](http://b1ix.net/184)
