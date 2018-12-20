@@ -105,5 +105,7 @@ $ make
 # or   
 $ python setup.py build_ext --inplace   
 ```
+Note: 위 방법으로 설치하였을 경우, 미리 셋팅되어있는 가상환경에 설치되므로, 관련 프로그램을 해당 가상환경에서 운용해야 함.   
+
 # ffmpeg를 별도로 셋팅하고 싶은 경우
 [ref](http://b1ix.net/184)
