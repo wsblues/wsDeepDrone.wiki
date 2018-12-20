@@ -85,7 +85,7 @@ Docker CE(개발자 위한 무료버전)
 sudo rm -rf /var/lib/apt/lists/*
 sudo apt-get update
 ```   
-* av install 관련 해결
+# av install 관련 해결
 ```bash
 # Get PyAV from GitHub.   
 $ git clone git@github.com:mikeboers/PyAV.git   
