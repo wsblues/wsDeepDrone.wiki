@@ -1,6 +1,17 @@
 # DeepLearning 환경 셋팅
 **Tool : CUDA 10.0 + cudnn 7.6**
 
+## Nvidia Driver Setting
+```bash 
+sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo apt-get update
+sudo apt-get install nvidia-440
+```   
+
+## CUDA & Cudnn Setting
+* Autoinstall is not recommended!!   
+* Instead, down the source file from the NVIDIA homepage   
+
 [참고[CUDA10.0+cudnn7.6]](https://greedywyatt.tistory.com/106)    
 * Verification of CUDA
 ```bash
@@ -17,13 +28,6 @@ cat /usr/include/cudnn.h | grep CUDNN_MAJOR -A 2
    
 
 **Tool : Tensorflow 1.4 + CUDA 8.0 + cudnn 6.0**
-
-## Nvidia Driver Setting
-```bash 
-sudo add-apt-repository ppa:graphics-drivers/ppa
-sudo apt-get update
-sudo apt-get install nvidia-367
-```   
 
 ## CUDA + cudnn 설치
 [참고[CUDA8.0+cudnn6.0]](https://yunsangq.github.io/articles/2017-02/Ubuntu-16.04(64bit),-CUDA-8.0,-cuDNN-5.1-Install)  
