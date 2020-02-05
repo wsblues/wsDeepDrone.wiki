@@ -1,5 +1,5 @@
 # DeepLearning 환경 셋팅
-**Tool : CUDA 10.0 + cudnn 7.6**
+**Tool : CUDA 10.0 + cudnn 7.6**   
 [Autoinstall Ref](https://smprlab.tistory.com/29)   
 
 ## Nvidia Driver Setting
@@ -12,7 +12,7 @@ sudo apt-get install nvidia-440
 ## CUDA & Cudnn Setting 
 * Instead of autoinstall, down the source file from the NVIDIA homepage   
 
-[참고[CUDA10.0+cudnn7.6]](https://greedywyatt.tistory.com/106)    
+[참고[CUDA10.1+cudnn7.6]](https://hiseon.me/linux/ubuntu/cuda-install/)    
 * Verification of CUDA
 ```bash
 cat /usr/local/cuda/version.txt   
