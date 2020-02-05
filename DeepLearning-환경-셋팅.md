@@ -1,4 +1,8 @@
 # DeepLearning 환경 셋팅
+**Tool : CUDA 10.0 + cudnn 7.6**
+
+[참고[CUDA10.0+cudnn7.6]](https://greedywyatt.tistory.com/106)
+
 **Tool : Tensorflow 1.4 + CUDA 8.0 + cudnn 6.0**
 
 ## Nvidia Driver Setting
