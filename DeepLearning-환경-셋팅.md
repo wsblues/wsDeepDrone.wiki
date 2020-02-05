@@ -10,7 +10,16 @@ sudo apt-get install nvidia-440
 ```   
 
 ## CUDA & Cudnn Setting 
-* Instead of autoinstall, down the source file from the NVIDIA homepage   
+* Instead of autoinstall, apply apt get.      
+* After installation, add following comments into .bashrc.   
+```bash   
+export PATH=/usr/local/cuda-10.0/bin${PATH:+:${PATH}}   
+export LD_LIBRARY_PATH=/usr/local/cuda-10.0/lib64${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}   
+```    
+* To check the path setting   
+```bash   
+$PATH   
+```
 
 [참고[CUDA10.1+cudnn7.6]](https://hiseon.me/linux/ubuntu/cuda-install/)    
 * Verification of CUDA
