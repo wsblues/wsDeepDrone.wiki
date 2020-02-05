@@ -27,7 +27,7 @@ cat /usr/include/cudnn.h | grep CUDNN_MAJOR -A 2
 ```
    
 ## Docker Setting
-[ref](https://hiseon.me/linux/ubuntu/install-docker/)   
+[Docker Ref](https://hiseon.me/linux/ubuntu/install-docker/)   
 
 
 **Tool : Tensorflow 1.4 + CUDA 8.0 + cudnn 6.0**
