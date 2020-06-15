@@ -10,7 +10,7 @@ sudo apt-get install nvidia-440
 ```   
 
 ## CUDA & Cudnn Setting 
-[참고[CUDA10.1+cudnn7.6]](https://leesh0523.tistory.com/entry/NDIVIA-Driver-CUDA-cuDNN-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)    
+[참고[CUDA10.2+cudnn7.6.5]](https://leesh0523.tistory.com/entry/NDIVIA-Driver-CUDA-cuDNN-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)    
 * Instead of autoinstall, apply apt get.      
 * After installation, add following comments into .bashrc.   
 ```bash   
